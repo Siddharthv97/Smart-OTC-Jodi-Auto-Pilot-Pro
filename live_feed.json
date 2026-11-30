@@ -348,10 +348,10 @@
     "rajdhani": "458-78-468"
   },
   "liveStatus": {
-    "mainBazar": "COMPLETE",
-    "timeBazar": "COMPLETE",
-    "kalyan": "COMPLETE",
-    "rajdhani": "COMPLETE"
+    "mainBazar": "ACTIVE",
+    "timeBazar": "ACTIVE",
+    "kalyan": "ACTIVE",
+    "rajdhani": "ACTIVE"
   },
   "manualWeekUpOverride": false,
   "passbook": [
@@ -367,6 +367,6 @@
     "single": 94,
     "sp": 1400
   },
-  "updatedAt": "2026-12-01 03:08:33 IST",
+  "updatedAt": "2026-12-01 05:14:50 IST",
   "weekUpJodi": "17"
 }
