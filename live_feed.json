@@ -337,19 +337,19 @@
   },
   "feederDates": {
     "mainBazar": "30/11/2026 (Mon)",
-    "timeBazar": "30/11/2026 (Mon)",
+    "timeBazar": "01/12/2026 (Tue)",
     "kalyan": "30/11/2026 (Mon)",
     "rajdhani": "30/11/2026 (Mon)"
   },
   "feeders": {
     "mainBazar": "116-88-125",
-    "timeBazar": "349-67-179",
+    "timeBazar": "112-41-489",
     "kalyan": "500-56-880",
     "rajdhani": "458-78-468"
   },
   "liveStatus": {
     "mainBazar": "ACTIVE",
-    "timeBazar": "ACTIVE",
+    "timeBazar": "COMPLETE",
     "kalyan": "ACTIVE",
     "rajdhani": "ACTIVE"
   },
@@ -367,6 +367,6 @@
     "single": 94,
     "sp": 1400
   },
-  "updatedAt": "2026-12-01 12:16:22 IST",
+  "updatedAt": "2026-12-01 14:13:23 IST",
   "weekUpJodi": "17"
 }
