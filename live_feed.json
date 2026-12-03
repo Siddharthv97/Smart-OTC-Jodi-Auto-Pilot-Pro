@@ -342,7 +342,12 @@
             "close": "260",
             "date": "01/12/2026 (Tue)"
           },
-          null,
+          {
+            "open": "266",
+            "jodi": "46",
+            "close": "150",
+            "date": "02/12/2026 (Wed)"
+          },
           null,
           null,
           null
@@ -351,21 +356,21 @@
     ]
   },
   "feederDates": {
-    "mainBazar": "01/12/2026 (Tue)",
-    "timeBazar": "02/12/2026 (Wed)",
-    "kalyan": "02/12/2026 (Wed)",
-    "rajdhani": "01/12/2026 (Tue)"
+    "mainBazar": "02/12/2026 (Wed)",
+    "timeBazar": "03/12/2026 (Thu)",
+    "kalyan": "03/12/2026 (Thu) \u2022 LIVE",
+    "rajdhani": "02/12/2026 (Wed)"
   },
   "feeders": {
-    "mainBazar": "188-77-458",
-    "timeBazar": "290-11-227",
-    "kalyan": "290-11-137",
-    "rajdhani": "450-98-260"
+    "mainBazar": "340-73-256",
+    "timeBazar": "568-95-113",
+    "kalyan": "789-4*-***",
+    "rajdhani": "266-46-150"
   },
   "liveStatus": {
     "mainBazar": "ACTIVE",
     "timeBazar": "COMPLETE",
-    "kalyan": "COMPLETE",
+    "kalyan": "LIVE",
     "rajdhani": "ACTIVE"
   },
   "manualWeekUpOverride": false,
@@ -382,6 +387,6 @@
     "single": 94,
     "sp": 1400
   },
-  "updatedAt": "2026-12-02 20:48:05 IST",
+  "updatedAt": "2026-12-03 16:06:00 IST",
   "weekUpJodi": "17"
 }
