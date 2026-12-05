@@ -394,8 +394,8 @@
   },
   "liveStatus": {
     "mainBazar": "ACTIVE",
-    "timeBazar": "COMPLETE",
-    "kalyan": "COMPLETE",
+    "timeBazar": "ACTIVE",
+    "kalyan": "ACTIVE",
     "rajdhani": "ACTIVE"
   },
   "manualWeekUpOverride": false,
@@ -412,6 +412,6 @@
     "single": 94,
     "sp": 1400
   },
-  "updatedAt": "2026-12-06 02:45:24 IST",
+  "updatedAt": "2026-12-06 04:11:06 IST",
   "weekUpJodi": "17"
 }
