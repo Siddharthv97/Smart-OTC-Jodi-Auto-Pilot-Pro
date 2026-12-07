@@ -2,47 +2,6 @@
   "charts": {
     "kalyan": [
       {
-        "week": "26/10/2026",
-        "days": [
-          {
-            "open": "259",
-            "jodi": "68",
-            "close": "170",
-            "date": "26/10/2026 (Mon)"
-          },
-          {
-            "open": "358",
-            "jodi": "63",
-            "close": "238",
-            "date": "27/10/2026 (Tue)"
-          },
-          {
-            "open": "178",
-            "jodi": "64",
-            "close": "130",
-            "date": "28/10/2026 (Wed)"
-          },
-          {
-            "open": "130",
-            "jodi": "48",
-            "close": "558",
-            "date": "29/10/2026 (Thu)"
-          },
-          {
-            "open": "779",
-            "jodi": "34",
-            "close": "149",
-            "date": "30/10/2026 (Fri)"
-          },
-          {
-            "open": "590",
-            "jodi": "40",
-            "close": "127",
-            "date": "31/10/2026 (Sat)"
-          }
-        ]
-      },
-      {
         "week": "02/11/2026",
         "days": [
           {
@@ -200,45 +159,25 @@
             "date": "05/12/2026 (Sat)"
           }
         ]
+      },
+      {
+        "week": "07/12/2026",
+        "days": [
+          {
+            "open": "148",
+            "jodi": "31",
+            "close": "344",
+            "date": "07/12/2026 (Mon)"
+          },
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
       }
     ],
     "rajdhani": [
-      {
-        "week": "26/10/2026",
-        "days": [
-          {
-            "open": "458",
-            "jodi": "78",
-            "close": "378",
-            "date": "26/10/2026 (Mon)"
-          },
-          {
-            "open": "179",
-            "jodi": "75",
-            "close": "339",
-            "date": "27/10/2026 (Tue)"
-          },
-          {
-            "open": "199",
-            "jodi": "96",
-            "close": "268",
-            "date": "28/10/2026 (Wed)"
-          },
-          {
-            "open": "570",
-            "jodi": "21",
-            "close": "236",
-            "date": "29/10/2026 (Thu)"
-          },
-          {
-            "open": "347",
-            "jodi": "40",
-            "close": "668",
-            "date": "30/10/2026 (Fri)"
-          },
-          null
-        ]
-      },
       {
         "week": "02/11/2026",
         "days": [
@@ -377,26 +316,42 @@
           },
           null
         ]
+      },
+      {
+        "week": "07/12/2026",
+        "days": [
+          {
+            "open": "127",
+            "jodi": "05",
+            "close": "690",
+            "date": "07/12/2026 (Mon)"
+          },
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
       }
     ]
   },
   "feederDates": {
-    "mainBazar": "04/12/2026 (Fri)",
-    "timeBazar": "05/12/2026 (Sat)",
-    "kalyan": "05/12/2026 (Sat)",
-    "rajdhani": "04/12/2026 (Fri)"
+    "mainBazar": "07/12/2026 (Mon)",
+    "timeBazar": "07/12/2026 (Mon)",
+    "kalyan": "07/12/2026 (Mon)",
+    "rajdhani": "07/12/2026 (Mon)"
   },
   "feeders": {
-    "mainBazar": "147-27-449",
-    "timeBazar": "770-40-569",
-    "kalyan": "170-82-589",
-    "rajdhani": "159-59-900"
+    "mainBazar": "367-61-227",
+    "timeBazar": "288-83-157",
+    "kalyan": "148-31-344",
+    "rajdhani": "127-05-690"
   },
   "liveStatus": {
-    "mainBazar": "ACTIVE",
-    "timeBazar": "ACTIVE",
-    "kalyan": "ACTIVE",
-    "rajdhani": "ACTIVE"
+    "mainBazar": "COMPLETE",
+    "timeBazar": "COMPLETE",
+    "kalyan": "COMPLETE",
+    "rajdhani": "COMPLETE"
   },
   "manualWeekUpOverride": false,
   "passbook": [
@@ -412,6 +367,6 @@
     "single": 94,
     "sp": 1400
   },
-  "updatedAt": "2026-12-06 06:02:51 IST",
+  "updatedAt": "2026-12-08 03:35:25 IST",
   "weekUpJodi": "17"
 }
