@@ -358,10 +358,10 @@
     "rajdhani": "135-94-257"
   },
   "liveStatus": {
-    "mainBazar": "COMPLETE",
-    "timeBazar": "COMPLETE",
-    "kalyan": "COMPLETE",
-    "rajdhani": "COMPLETE"
+    "mainBazar": "ACTIVE",
+    "timeBazar": "ACTIVE",
+    "kalyan": "ACTIVE",
+    "rajdhani": "ACTIVE"
   },
   "manualWeekUpOverride": false,
   "passbook": [
@@ -377,6 +377,6 @@
     "single": 94,
     "sp": 1400
   },
-  "updatedAt": "2026-12-09 03:49:06 IST",
+  "updatedAt": "2026-12-09 05:18:59 IST",
   "weekUpJodi": "17"
 }
