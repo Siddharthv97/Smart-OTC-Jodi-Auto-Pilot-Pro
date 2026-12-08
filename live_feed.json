@@ -348,10 +348,10 @@
     "rajdhani": "127-05-690"
   },
   "liveStatus": {
-    "mainBazar": "COMPLETE",
-    "timeBazar": "COMPLETE",
-    "kalyan": "COMPLETE",
-    "rajdhani": "COMPLETE"
+    "mainBazar": "ACTIVE",
+    "timeBazar": "ACTIVE",
+    "kalyan": "ACTIVE",
+    "rajdhani": "ACTIVE"
   },
   "manualWeekUpOverride": false,
   "passbook": [
@@ -367,6 +367,6 @@
     "single": 94,
     "sp": 1400
   },
-  "updatedAt": "2026-12-08 03:35:25 IST",
+  "updatedAt": "2026-12-08 05:34:13 IST",
   "weekUpJodi": "17"
 }
