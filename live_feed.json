@@ -353,10 +353,10 @@
             "date": "15/12/2026 (Tue)"
           },
           {
-            "open": "233",
-            "jodi": "84",
             "close": "699",
-            "date": "16/12/2026 (Wed)"
+            "date": "16/12/2026 (Wed)",
+            "jodi": "84",
+            "open": "233"
           },
           null,
           null,
@@ -378,10 +378,10 @@
     "rajdhani": "233-84-699"
   },
   "liveStatus": {
-    "mainBazar": "COMPLETE",
-    "timeBazar": "COMPLETE",
-    "kalyan": "COMPLETE",
-    "rajdhani": "COMPLETE"
+    "mainBazar": "ACTIVE",
+    "timeBazar": "ACTIVE",
+    "kalyan": "ACTIVE",
+    "rajdhani": "ACTIVE"
   },
   "manualWeekUpOverride": false,
   "passbook": [
@@ -397,6 +397,6 @@
     "single": 94,
     "sp": 1400
   },
-  "updatedAt": "2026-12-17 03:10:31 IST",
+  "updatedAt": "2026-12-17 04:31:23 IST",
   "weekUpJodi": "17"
 }
