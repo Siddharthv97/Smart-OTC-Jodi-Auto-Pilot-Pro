@@ -2,47 +2,6 @@
   "charts": {
     "kalyan": [
       {
-        "week": "16/11/2026",
-        "days": [
-          {
-            "open": "359",
-            "jodi": "78",
-            "close": "350",
-            "date": "16/11/2026 (Mon)"
-          },
-          {
-            "open": "135",
-            "jodi": "92",
-            "close": "147",
-            "date": "17/11/2026 (Tue)"
-          },
-          {
-            "open": "256",
-            "jodi": "30",
-            "close": "145",
-            "date": "18/11/2026 (Wed)"
-          },
-          {
-            "open": "289",
-            "jodi": "92",
-            "close": "679",
-            "date": "19/11/2026 (Thu)"
-          },
-          {
-            "open": "150",
-            "jodi": "69",
-            "close": "568",
-            "date": "20/11/2026 (Fri)"
-          },
-          {
-            "open": "358",
-            "jodi": "65",
-            "close": "267",
-            "date": "21/11/2026 (Sat)"
-          }
-        ]
-      },
-      {
         "week": "23/11/2026",
         "days": [
           {
@@ -204,6 +163,22 @@
             "close": "450",
             "date": "19/12/2026 (Sat)"
           }
+        ]
+      },
+      {
+        "week": "21/12/2026",
+        "days": [
+          {
+            "open": "347",
+            "jodi": "46",
+            "close": "600",
+            "date": "21/12/2026 (Mon)"
+          },
+          null,
+          null,
+          null,
+          null,
+          null
         ]
       }
     ],
@@ -391,22 +366,22 @@
     ]
   },
   "feederDates": {
-    "mainBazar": "18/12/2026 (Fri)",
-    "timeBazar": "19/12/2026 (Sat)",
-    "kalyan": "19/12/2026 (Sat)",
-    "rajdhani": "18/12/2026 (Fri)"
+    "mainBazar": "21/12/2026 (Mon) \u2022 LIVE",
+    "timeBazar": "21/12/2026 (Mon)",
+    "kalyan": "21/12/2026 (Mon)",
+    "rajdhani": "21/12/2026 (Mon) \u2022 LIVE"
   },
   "feeders": {
-    "mainBazar": "358-61-579",
-    "timeBazar": "236-13-120",
-    "kalyan": "180-99-450",
-    "rajdhani": "457-69-559"
+    "mainBazar": "248-4*-***",
+    "timeBazar": "449-70-488",
+    "kalyan": "347-46-600",
+    "rajdhani": "123-6*-***"
   },
   "liveStatus": {
-    "mainBazar": "ACTIVE",
+    "mainBazar": "LIVE",
     "timeBazar": "COMPLETE",
     "kalyan": "COMPLETE",
-    "rajdhani": "ACTIVE"
+    "rajdhani": "LIVE"
   },
   "manualWeekUpOverride": false,
   "passbook": [
@@ -422,6 +397,6 @@
     "single": 94,
     "sp": 1400
   },
-  "updatedAt": "2026-12-20 03:09:46 IST",
+  "updatedAt": "2026-12-21 23:38:51 IST",
   "weekUpJodi": "17"
 }
