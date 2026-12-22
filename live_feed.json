@@ -351,22 +351,22 @@
     ]
   },
   "feederDates": {
-    "mainBazar": "21/12/2026 (Mon)",
+    "mainBazar": "22/12/2026 (Tue) \u2022 LIVE",
     "timeBazar": "22/12/2026 (Tue)",
     "kalyan": "22/12/2026 (Tue)",
-    "rajdhani": "21/12/2026 (Mon)"
+    "rajdhani": "22/12/2026 (Tue) \u2022 LIVE"
   },
   "feeders": {
-    "mainBazar": "248-48-279",
+    "mainBazar": "580-3*-***",
     "timeBazar": "160-79-559",
     "kalyan": "379-92-679",
-    "rajdhani": "123-68-800"
+    "rajdhani": "120-3*-***"
   },
   "liveStatus": {
-    "mainBazar": "ACTIVE",
+    "mainBazar": "LIVE",
     "timeBazar": "COMPLETE",
     "kalyan": "COMPLETE",
-    "rajdhani": "ACTIVE"
+    "rajdhani": "LIVE"
   },
   "manualWeekUpOverride": false,
   "passbook": [
@@ -382,6 +382,6 @@
     "single": 94,
     "sp": 1400
   },
-  "updatedAt": "2026-12-22 21:36:05 IST",
+  "updatedAt": "2026-12-22 23:13:36 IST",
   "weekUpJodi": "17"
 }
