@@ -388,10 +388,10 @@
     "rajdhani": "240-61-669"
   },
   "liveStatus": {
-    "mainBazar": "COMPLETE",
-    "timeBazar": "COMPLETE",
-    "kalyan": "COMPLETE",
-    "rajdhani": "COMPLETE"
+    "mainBazar": "ACTIVE",
+    "timeBazar": "ACTIVE",
+    "kalyan": "ACTIVE",
+    "rajdhani": "ACTIVE"
   },
   "manualWeekUpOverride": false,
   "passbook": [
@@ -407,6 +407,6 @@
     "single": 94,
     "sp": 1400
   },
-  "updatedAt": "2026-12-25 02:45:36 IST",
+  "updatedAt": "2026-12-25 04:44:32 IST",
   "weekUpJodi": "17"
 }
