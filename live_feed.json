@@ -398,10 +398,10 @@
     "rajdhani": "480-24-356"
   },
   "liveStatus": {
-    "mainBazar": "COMPLETE",
-    "timeBazar": "COMPLETE",
-    "kalyan": "COMPLETE",
-    "rajdhani": "COMPLETE"
+    "mainBazar": "ACTIVE",
+    "timeBazar": "ACTIVE",
+    "kalyan": "ACTIVE",
+    "rajdhani": "ACTIVE"
   },
   "manualWeekUpOverride": false,
   "passbook": [
@@ -417,6 +417,6 @@
     "single": 94,
     "sp": 1400
   },
-  "updatedAt": "2026-12-26 02:46:50 IST",
+  "updatedAt": "2026-12-26 04:41:42 IST",
   "weekUpJodi": "17"
 }
