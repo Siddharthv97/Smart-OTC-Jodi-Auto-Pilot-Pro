@@ -368,10 +368,10 @@
     "rajdhani": "238-32-138"
   },
   "liveStatus": {
-    "mainBazar": "COMPLETE",
-    "timeBazar": "COMPLETE",
-    "kalyan": "COMPLETE",
-    "rajdhani": "COMPLETE"
+    "mainBazar": "ACTIVE",
+    "timeBazar": "ACTIVE",
+    "kalyan": "ACTIVE",
+    "rajdhani": "ACTIVE"
   },
   "manualWeekUpOverride": false,
   "passbook": [
@@ -387,6 +387,6 @@
     "single": 94,
     "sp": 1400
   },
-  "updatedAt": "2026-12-30 03:41:37 IST",
+  "updatedAt": "2026-12-30 05:24:55 IST",
   "weekUpJodi": "17"
 }
