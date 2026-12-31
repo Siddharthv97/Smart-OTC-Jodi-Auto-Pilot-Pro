@@ -388,10 +388,10 @@
     "rajdhani": "660-23-139"
   },
   "liveStatus": {
-    "mainBazar": "COMPLETE",
-    "timeBazar": "COMPLETE",
-    "kalyan": "COMPLETE",
-    "rajdhani": "COMPLETE"
+    "mainBazar": "ACTIVE",
+    "timeBazar": "ACTIVE",
+    "kalyan": "ACTIVE",
+    "rajdhani": "ACTIVE"
   },
   "manualWeekUpOverride": false,
   "passbook": [
@@ -407,6 +407,6 @@
     "single": 94,
     "sp": 1400
   },
-  "updatedAt": "2027-01-01 03:20:48 IST",
+  "updatedAt": "2027-01-01 05:22:53 IST",
   "weekUpJodi": "17"
 }
