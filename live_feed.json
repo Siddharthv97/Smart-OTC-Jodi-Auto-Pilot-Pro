@@ -386,19 +386,19 @@
     ]
   },
   "feederDates": {
-    "mainBazar": "01/01/2027 (Fri) \u2022 LIVE",
+    "mainBazar": "01/01/2027 (Fri)",
     "timeBazar": "01/01/2027 (Fri)",
     "kalyan": "01/01/2027 (Fri)",
     "rajdhani": "01/01/2027 (Fri)"
   },
   "feeders": {
-    "mainBazar": "128-1*-***",
+    "mainBazar": "128-17-458",
     "timeBazar": "569-05-366",
     "kalyan": "119-18-468",
     "rajdhani": "120-30-145"
   },
   "liveStatus": {
-    "mainBazar": "LIVE",
+    "mainBazar": "COMPLETE",
     "timeBazar": "COMPLETE",
     "kalyan": "COMPLETE",
     "rajdhani": "COMPLETE"
@@ -417,6 +417,6 @@
     "single": 94,
     "sp": 1400
   },
-  "updatedAt": "2027-01-02 00:05:04 IST",
+  "updatedAt": "2027-01-02 00:19:22 IST",
   "weekUpJodi": "17"
 }
